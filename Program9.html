@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoisting</title>
+</head>
+<body>
+    <!-- Hoisting is js behaviour which moving declaration to the top of thier scope before code executes. -->
+    <script>
+        console.log(a);
+        let a = 5;//Reference Error;
+
+        console.log(b);
+        var b = 10;//undefined
+    </script>
+</body>
+</html>

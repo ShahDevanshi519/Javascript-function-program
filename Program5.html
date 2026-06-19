@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fibonacii Serise Using Recursive Function</title>
+</head>
+<body>
+    <div id="root"></div>
+    <script>
+        function recurivefibo(num){
+            if(num <= 1)
+                return num;
+
+            return recurivefibo(num-1)+recurivefibo(num-2);
+        }
+       
+        let num = 10;
+        let result = ""
+        for(let i=0;i<num;i++){
+            result += recurivefibo(i) + " ";
+        }
+
+        document.getElementById("root").innerText = result;
+    </script>
+</body>
+</html>

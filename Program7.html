@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Callback function</title>
+</head>
+<body>
+    <!--When one function is pass as another function argument which is execute later.  -->
+    <script>
+        function greet(){
+            return "I Am Callback Function"
+        }
+
+        function higherorderfun(callback){
+            console.log("I Am Higher Order FUnction!");
+            console.log(greet());
+        }
+
+        higherorderfun(greet);
+    </script>
+</body>
+</html>

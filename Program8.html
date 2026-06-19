@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clousure</title>
+</head>
+<body>
+    <!-- Clousure is created when inner function remeber and can access the variable of outer function 
+     even after outer function is finished the execution -->
+     <script>
+        function outer(){
+            let count = 0;
+            function inner(){
+                count++;
+                console.log(count);
+            }
+
+            return inner;
+        }
+        let counter = outer();
+        counter();
+        counter();
+    
+     </script>
+</body>
+</html>

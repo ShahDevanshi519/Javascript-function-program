@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Higher Order Function</title>
+</head>
+<body>
+    <!-- When one function take another function as argument It is called higher order function. -->
+    <script>
+        function greet(){
+            return "Hello World";
+        }
+
+        function higherorderfun(callback){
+            console.log(greet());
+        }
+
+        higherorderfun(greet);
+    </script>
+</body>
+</html>

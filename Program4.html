@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recursive Function</title>
+</head>
+<body>
+    <form>
+        Enter Number:<input type="text" id="text"><br><br>
+        <button type="button" onclick="handlefact()">Click Me</button>
+    </form>
+    <div id="root"></div>
+    <script>
+        function recursivefact(num){
+            let fact = 1;
+            if(num < 0)
+                return "Factorial Is Not Possible!";
+            else if(num === 0 || num === 1)
+                return 1;
+            else
+                return num * recursivefact(num - 1);
+            
+        }
+        function handlefact(){
+            let num = Number(document.getElementById("text").value);
+            let ans = recursivefact(num);
+            document.getElementById("root").innerText = "Factorial Of Number = " + ans;
+        }
+    </script>
+</body>
+</html>

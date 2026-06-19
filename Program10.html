@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Debouncing Function</title>
+</head>
+<body>
+    <!-- Debouncing Function means delays the execution of function until user stop perfoming action for a specified amount of time  -->
+     <form>
+        <input type="text" onkeyup="debouncFunction()" placeholder="search here...">
+     </form>
+     <script>
+        let timer;
+
+        function getData(){
+            console.log("Fetching Data...")
+        }
+
+        function debouncFunction(){
+            clearTimeout(timer);
+
+            timer = setTimeout(() => {
+                getData();
+            },1000)
+        }
+
+        
+    
+     </script>
+</body>
+</html>
